@@ -168,7 +168,7 @@ class Controller(private val app: Application) {
 
     // ---------- действия ----------
 
-    fun setSens(v: String) {
+    fun updateSens(v: String) {
         sens = v.filter { it.isDigit() || it == '.' || it == ',' }.take(6)
         save()
     }
