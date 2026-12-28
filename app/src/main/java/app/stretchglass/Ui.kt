@@ -310,7 +310,7 @@ private fun SensCard(c: Controller) {
         ) {
             BasicTextField(
                 value = c.sens,
-                onValueChange = { c.setSens(it) },
+                onValueChange = { c.updateSens(it) },
                 singleLine = true,
                 textStyle = TextStyle(color = Color.White, fontSize = 22.sp),
                 cursorBrush = SolidColor(Color.White),
