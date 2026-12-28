@@ -3,9 +3,8 @@
 Растяг (`wm size`) и расчёт поправки сенсы для Standoff 2 через Shizuku. Интерфейс в стиле Liquid Glass.
 
 ## Как получить APK без компьютера
-1. Создай репозиторий на GitHub и залей туда содержимое этой папки (кнопка «Upload files»).
-2. Вкладка **Actions → Build APK → Run workflow**.
-3. Через пару минут скачай артефакт `StretchGlass-debug-apk`, распакуй и установи APK.
+1. Открой вкладку **Actions → Build APK → Run workflow**.
+2. Через пару минут скачай артефакт `StretchGlass-debug-apk`, распакуй и установи APK.
 
 ## Через Android Studio
 Открой папку как проект, Run на телефоне. Нужен JDK 17.
