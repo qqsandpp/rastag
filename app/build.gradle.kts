@@ -12,8 +12,8 @@ android {
 
     defaultConfig {
         applicationId = "app.stretchglass"
-        minSdk = 31          // Modifier.blur (Liquid Glass фон) работает с Android 12+
-        targetSdk = 36       // Android 16
+        minSdk = 31
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
